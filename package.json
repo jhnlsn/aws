@@ -1,0 +1,13 @@
+{
+  "name": "aws-diagrams",
+  "private": true,
+  "scripts": {
+    "lint": "html-validate \"**/*.html\"",
+    "test": "node --test",
+    "csp": "node scripts/update-csp.mjs"
+  },
+  "devDependencies": {
+    "html-validate": "11.30.0",
+    "playwright-core": "1.66.1"
+  }
+}
